@@ -1,0 +1,26 @@
+[
+    {
+    "airlineName": "Air India",
+    "fromPlace": "Mumbai",
+    "toPlace": "DEL",
+    "flightDateTime": "2026-11-16T14:30:00",
+    "price": 166724.00,
+    "totalSeats": 180
+    },
+    {
+    "airlineName": "Indigo",
+    "fromPlace": "DEL",
+    "toPlace": "Mumbai",
+    "flightDateTime": "2026-10-16T14:30:00",
+    "price": 166724.00,
+    "totalSeats": 180
+    },
+    {
+    "airlineName": "SpiceJet",
+    "fromPlace": "Mumbai",
+    "toPlace": "DEL",
+    "flightDateTime": "2026-12-16T14:30:00",
+    "price": 166724.00,
+    "totalSeats": 180
+    }
+]
